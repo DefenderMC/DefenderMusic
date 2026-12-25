@@ -1,0 +1,28 @@
+name: DefenderMusic
+version: '2.4.0'
+main: smp.defender.music.DefenderMusic
+api-version: '1.21'
+description: Boomboxes, music players and headphones for Simple Voice Chat
+depend: [voicechat]
+softdepend: [packetevents]
+commands:
+  recipes:
+    description: See the recipes of all the custom items
+    usage: /recipes
+  boombox:
+    description: Give a boombox
+    usage: /boombox [player]
+    permission: defender.music
+  musicplayer:
+    description: Give a small music player
+    usage: /musicplayer [player]
+    permission: defender.music
+  song:
+    description: See the song library or remove your songs
+    usage: /song [list | remove <name>]
+permissions:
+  defender.music:
+    default: op
+  defender.songs:
+    description: Add songs for others and remove any song
+    default: op
